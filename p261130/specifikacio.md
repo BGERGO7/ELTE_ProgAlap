@@ -6,4 +6,4 @@ https://progalap.elte.hu/specifikacio/v1/?uuid=2ed1d5c1-5400-445b-8c46-8f0f719c7
 
 Beni megoldasa:
 
-https://progalap.elte.hu/specifikacio/v1/?uuid=a6843d0a-6de0-484c-8b40-08f99d87fcbc
+https://progalap.elte.hu/specifikacio/v1/?uuid=86452242-364b-4c8d-a0c0-4d21a59ac73c
