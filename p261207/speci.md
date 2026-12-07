@@ -1,0 +1,1 @@
+https://progalap.elte.hu/specifikacio/v1/?uuid=3c022c46-f9b8-4f8c-b6e4-7b5bc7bbcb41
